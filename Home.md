@@ -1,5 +1,5 @@
-Welcome to the Softeer-Bootcamp wiki!
-여기에는 매일의 회고록이 올라옵니다!
+Welcome to the Softeer-Bootcamp wiki! <br>
+여기에는 매일의 회고록이 올라옵니다!<br>
 
 ## W1 회고록 모음
 [링크](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
