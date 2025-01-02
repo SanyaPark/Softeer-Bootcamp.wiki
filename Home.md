@@ -1,21 +1,13 @@
 Welcome to the Softeer-Bootcamp wiki! <br>
 여기에는 매일의 회고록이 올라옵니다!<br>
 
-## W1 회고록 모음
-[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1) | 
+## W1 회고록 모음[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1) | 
 [0102](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W1/recall_0102.md) |
 [0103]()
-## W2 회고록 모음
-[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
-## W3 회고록 모음
-[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
-## W4 회고록 모음
-[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
-## W5 회고록 모음
-[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
-## W6 회고록 모음
-[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
-## W7 회고록 모음
-[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
-## W8 회고록 모음
-[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
+## W2 회고록 모음[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
+## W3 회고록 모음[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
+## W4 회고록 모음[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
+## W5 회고록 모음[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
+## W6 회고록 모음[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
+## W7 회고록 모음[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
+## W8 회고록 모음[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
