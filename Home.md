@@ -6,7 +6,7 @@ Welcome to the Softeer-Bootcamp wiki! <br>
 [0103](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W1/recall_0103.md)&emsp; | &emsp;
 [0106](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W1/recall_0106.md)&emsp; | &emsp;
 [0107](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W1/recall_0107.md)&emsp; | &emsp;
-[0108]()&emsp; | &emsp;
+[0108](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W1/recall_0108.md)&emsp; | &emsp;
 ## W2 회고록 모음[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
 ## W3 회고록 모음[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
 ## W4 회고록 모음[🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
