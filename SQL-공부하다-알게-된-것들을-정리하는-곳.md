@@ -1,6 +1,5 @@
-# SQL 공부하다 알게 된 것들을 정리하는 곳
----
-## Question
+
+## ❓Question❓
 ### cursor.execute() / conn.execute()의 차이 (conn = sqlite3.connect('db'))
 > Answer
 
@@ -62,7 +61,7 @@ runSQL(
     - 서브쿼리: 특정 공급업체의 ProductName 리스트(비어 있거나 최소 하나의 값 포함).
     - 메인 쿼리: EXISTS 조건을 만족하는 공급업체들의 SupplierName.
 ---
-## 기타 안되는 것들 및 대처 방안
+## 🤦‍♀️ 기타 안되는 것들 및 대처 방안
 
 ### Stored Procedure
 > 1. ```cursor.execute("SELECT * FROM Customers WHERE City = ?", (city,)) ``` 처럼 ?를 이용해 변수를 할당한다.
@@ -91,7 +90,7 @@ runSQL(
 > 대체 방법 2. NOT EXISTS 사용하기 -> 모든 값에 대해 조건을 만족해야 하므로 이를 NOT EXISTS로 표현할 수 있다
 
 ---
-# 기타 자주 쓸 것 같은 문법
+# ⚒️ 기타 자주 쓸 것 같은 문법
 
 ###SQL Wildcard 문자열
 > %, _, [], ^, -, {} 앞 두 가지 제외하고 PostgreSQL, MySQL 에서 사용 불가
