@@ -3,7 +3,7 @@
 ## Multiprocessing 모듈
 - Threading 모듈과 달리 GIL의 영향을 받지 않아 cpu-bound 작업에 효과적
 
-###multiprocessing.Pool
+### multiprocessing.Pool
 **multiprocessing.Pool(processes=None, initializer=None, initargs=())**
 * Processes: 생성할 프로세스 개수. 기본값은 CPU코어 수
 * Initializer: 각 프로세스가 시작될 때 호출할 초기화 함수
@@ -18,7 +18,7 @@
 * map 메서드는 리스트 각 요소에 대해 work_log를 병렬로 호출
 
 
-** Pool.map의 작업 분배 원리
+### Pool.map의 작업 분배 원리
 - 입력 리스트를 균등분배로 각 프로세스에 전달
 - - 각 요소는 튜플 형태로 전달되며 work_log 함수는 이를 해체해 사용
 - ‘순서대로’ 분배하므로 항상 최적 실행시간을 보장하진 않음
@@ -42,10 +42,10 @@ Process.join()으로 모든 프로세스가 종료될 때 까지 대기
 * 2. 출력 순서 예측 불가 (부모, 자식이 독립적으로 행동함)
 * 3. 좀비 프로세스
 * 4. 데이터 불일치
-* 
 
 
-        pool.starmap(push_task, [(tasks_to_accomplish, i)for i in range(10)])     
+### 시도했으나 실패한 방법: (pool에서 큐를 파라미터로 전달 시도)
+pool.starmap(push_task, [(tasks_to_accomplish, i)for i in range(10)])     
 
 RuntimeError: Queue objects should only be shared between processes through inheritance 이런 오류 메세지가 나왔어. 해결 방법을 설명해줘!
 문제의 원인
