@@ -21,7 +21,7 @@ Welcome to the Softeer-Bootcamp wiki! <br>
 
 
 ## W3 회고록 모음[ 🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W3)
->[0120](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W3/recall_0120.md)&emsp;| &emsp;
+>[0120](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/missions/W3/tmp_recall.md)&emsp;| &emsp;
 [0121](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W3/recall_0121.md)&emsp; | &emsp;
 [0122](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W3/recall_0122.md)&emsp; | &emsp;
 [0123](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W3/recall_0123.md)&emsp; | &emsp;
