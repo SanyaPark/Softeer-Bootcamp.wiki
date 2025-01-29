@@ -27,7 +27,16 @@ Welcome to the Softeer-Bootcamp wiki! <br>
 [0123](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W3/recall_0123.md)&emsp; | &emsp;
 [0124](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W3/recall_0124.md)&emsp; | &emsp;
 [주간 학습 정리 📚](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W3/Weekly_Study_Review.md)&emsp; | &emsp;
+
 ## W4 회고록 모음[ 🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W4)
+>[0120](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W4/recall_0127.md)&emsp;| &emsp;
+[0121](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W4/recall_0128.md)&emsp; | &emsp;
+[0122](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W4/recall_0129.md)&emsp; | &emsp;
+[0123](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W4/recall_0130.md)&emsp; | &emsp;
+[0124](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W4/recall_0131.md)&emsp; | &emsp;
+[주간 학습 정리 📚](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W4/Weekly_Study_Review.md)&emsp; | &emsp;
+
+
 ## W5 회고록 모음[ 🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W5)
 ## W6 회고록 모음[ 🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W6)
 ## W7 회고록 모음[ 🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W7)
