@@ -47,5 +47,13 @@ Welcome to the Softeer-Bootcamp wiki! <br>
 
 
 ## W6 회고록 모음[ 🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W6)
+>[0210](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W6/recall_0210.md)&emsp;| &emsp; 
+[0211](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W6/recall_0211.md)&emsp; | &emsp; 
+[0212](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W6/recall_0212.md)&emsp; | &emsp; 
+[0213](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W6/recall_0213.md)&emsp; | &emsp; 
+[0214](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W6/recall_0214.md)&emsp; | &emsp; 
+[주간 학습 정리 📚](https://github.com/SanyaPark/Softeer-Bootcamp/blob/main/DailyRecall/W6/Weekly_Study_Review.md)&emsp; | &emsp;
+
+
 ## W7 회고록 모음[ 🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W7)
 ## W8 회고록 모음[ 🔗](https://github.com/SanyaPark/Softeer-Bootcamp/wiki/W1)
